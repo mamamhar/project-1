@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amhar Super Market - Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <div class="logo-wrap">
+        <div class="logo-icon">A</div>
+        <div class="logo-text">Amhar Admin Panel</div>
+      </div>
+
+      <button id="menuToggle" class="menu-btn">☰</button>
+
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="offers.html">Offers</a>
+        <a href="about.html">About</a>
+        <a href="cart.html">Cart <span id="cartCountNav" class="cart-badge">0</span></a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container reveal">
+      <span class="badge">Admin Only</span>
+      <h1>Dashboard Control</h1>
+      <p>Manage products and offers with a clean premium dashboard.</p>
+
+      <div style="margin-top: 18px;">
+        <button id="adminLogoutBtn" class="btn btn-secondary ripple-target">Logout Admin</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container admin-layout-advanced">
+      <div class="glass-panel reveal">
+        <h2>Add Product</h2>
+
+        <form id="adminProductForm" onsubmit="return false;">
+          <input type="text" id="adminName" placeholder="Product name" required>
+          <input type="text" id="adminUnit" placeholder="Unit" required>
+          <input type="number" id="adminPrice" placeholder="Price" required>
+
+          <select id="adminCategory" required>
+            <option value="">Select Category</option>
+            <option value="Fruits">Fruits</option>
+            <option value="Vegetables">Vegetables</option>
+            <option value="Beverages">Beverages</option>
+            <option value="Bakery">Bakery</option>
+            <option value="Dairy">Dairy</option>
+            <option value="Household">Household</option>
+          </select>
+
+          <input type="text" id="adminImage" placeholder="Image URL" required>
+
+          <button type="button" class="btn btn-primary full ripple-target" onclick="addProduct()">
+            Add Product
+          </button>
+        </form>
+      </div>
+
+      <div class="glass-panel reveal">
+        <h2>Product List</h2>
+        <div id="adminProductList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container admin-layout-advanced">
+      <div class="glass-panel reveal">
+        <h2>Add Offer</h2>
+
+        <form id="adminOfferForm" onsubmit="return false;">
+          <input type="text" id="offerTitle" placeholder="Offer title" required>
+          <textarea id="offerDescription" placeholder="Offer description" required></textarea>
+          <input type="text" id="offerCode" placeholder="Offer code" required>
+
+          <select id="offerTheme" required>
+            <option value="">Select Theme</option>
+            <option value="gradient-red">Red Theme</option>
+            <option value="gradient-blue">Blue Theme</option>
+            <option value="gradient-green">Green Theme</option>
+          </select>
+
+          <button type="button" class="btn btn-primary full ripple-target" onclick="addOffer()">
+            Add Offer
+          </button>
+        </form>
+      </div>
+
+      <div class="glass-panel reveal">
+        <h2>Offer List</h2>
+        <div id="adminOfferList"></div>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keells Style - Checkout</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="image/logo.png">Amhar Super Market</div>
+      <button id="menuToggle" class="menu-btn">☰</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="offers.html">Offers</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+        <a href="cart.html">Cart <span id="cartCountNav" class="cart-badge">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Checkout</h1>
+      <p>Fill your details and place the order.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container checkout-layout">
+      <div class="info-card">
+        <h2>Billing Details</h2>
+        <form id="checkoutForm">
+          <input type="text" id="customerName" placeholder="Full Name" required>
+          <input type="text" id="customerAddress" placeholder="Address" required>
+          <input type="text" id="customerPhone" placeholder="Phone Number" required>
+          <input type="email" id="customerEmail" placeholder="Email Address" required>
+          <button type="submit" class="btn btn-primary full">Place Order</button>
+        </form>
+      </div>
+
+      <div class="info-card">
+        <h2>Order Summary</h2>
+        <div id="checkoutSummary"></div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

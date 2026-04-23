@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amhar Super Market - Products</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <header class="header glass">
+    <div class="container nav">
+      <div class="logo-wrap">
+        <div class="logo-icon">A</div>
+        <div class="logo-text">Amhar Super Market</div>
+      </div>
+      <button id="menuToggle" class="menu-btn">☰</button>
+      <nav id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="offers.html">Offers</a>
+        <a href="about.html">About</a>
+        <a href="cart.html">Cart <span id="cartCountNav" class="cart-badge">0</span></a>
+        <a href="login.html">Login</a>
+        <a href="signup.html">Signup</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container reveal">
+      <span class="badge">Animated Product Store</span>
+      <h1>All Products</h1>
+      <p>Search, filter, and explore beautifully animated grocery items.</p>
+
+      <input type="text" id="searchInput" class="search-box" placeholder="Search products..." />
+
+      <div class="category-filter">
+        <button class="filter-btn active-filter" onclick="filterByCategory('All', this)">All</button>
+        <button class="filter-btn" onclick="filterByCategory('Fruits', this)">Fruits</button>
+        <button class="filter-btn" onclick="filterByCategory('Vegetables', this)">Vegetables</button>
+        <button class="filter-btn" onclick="filterByCategory('Beverages', this)">Beverages</button>
+        <button class="filter-btn" onclick="filterByCategory('Bakery', this)">Bakery</button>
+        <button class="filter-btn" onclick="filterByCategory('Dairy', this)">Dairy</button>
+        <button class="filter-btn" onclick="filterByCategory('Household', this)">Household</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="product-grid" id="productList"></div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
